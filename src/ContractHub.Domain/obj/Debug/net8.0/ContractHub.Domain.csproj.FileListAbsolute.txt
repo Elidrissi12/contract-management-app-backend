@@ -1,0 +1,11 @@
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Domain\bin\Debug\net8.0\ContractHub.Domain.deps.json
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Domain\bin\Debug\net8.0\ContractHub.Domain.dll
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Domain\bin\Debug\net8.0\ContractHub.Domain.pdb
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Domain\obj\Debug\net8.0\ContractHub.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Domain\obj\Debug\net8.0\ContractHub.Domain.AssemblyInfoInputs.cache
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Domain\obj\Debug\net8.0\ContractHub.Domain.AssemblyInfo.cs
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Domain\obj\Debug\net8.0\ContractHub.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Domain\obj\Debug\net8.0\ContractHub.Domain.dll
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Domain\obj\Debug\net8.0\refint\ContractHub.Domain.dll
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Domain\obj\Debug\net8.0\ContractHub.Domain.pdb
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Domain\obj\Debug\net8.0\ref\ContractHub.Domain.dll

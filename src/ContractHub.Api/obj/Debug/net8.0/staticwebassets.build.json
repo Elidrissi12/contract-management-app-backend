@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "uW++KvQYgZ4feiwv3CC31DI+XQ7WjjUn2oLBCpCI3KI=",
+  "Source": "ContractHub.Api",
+  "BasePath": "_content/ContractHub.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

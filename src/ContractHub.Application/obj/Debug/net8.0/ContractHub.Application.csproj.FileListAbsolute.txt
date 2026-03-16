@@ -1,0 +1,15 @@
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Application\obj\Debug\net8.0\ContractHub.Application.csproj.AssemblyReference.cache
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Application\obj\Debug\net8.0\ContractHub.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Application\obj\Debug\net8.0\ContractHub.Application.AssemblyInfoInputs.cache
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Application\obj\Debug\net8.0\ContractHub.Application.AssemblyInfo.cs
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Application\obj\Debug\net8.0\ContractHub.Application.csproj.CoreCompileInputs.cache
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Application\bin\Debug\net8.0\ContractHub.Application.deps.json
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Application\bin\Debug\net8.0\ContractHub.Application.dll
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Application\bin\Debug\net8.0\ContractHub.Application.pdb
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Application\bin\Debug\net8.0\ContractHub.Domain.dll
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Application\bin\Debug\net8.0\ContractHub.Domain.pdb
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Application\obj\Debug\net8.0\Contract.1957BEF7.Up2Date
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Application\obj\Debug\net8.0\ContractHub.Application.dll
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Application\obj\Debug\net8.0\refint\ContractHub.Application.dll
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Application\obj\Debug\net8.0\ContractHub.Application.pdb
+C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Application\obj\Debug\net8.0\ref\ContractHub.Application.dll
