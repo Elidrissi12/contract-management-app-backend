@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\ContractHub.Api",
+    "\\src\\ContractHub.Api\\bin\\Debug",
+    "\\src\\ContractHub.Api\\bin\\Release",
+    "\\src\\ContractHub.Api\\obj\\Debug",
+    "\\src\\ContractHub.Api\\obj\\Release",
+    "\\src\\ContractHub.Application",
+    "\\src\\ContractHub.Application\\Dashboard",
+    "\\src\\ContractHub.Application\\Mappings"
+  ],
+  "SelectedNode": "\\src\\ContractHub.Application\\Dashboard\\IDashboardService.cs",
+  "PreviewInSolutionExplorer": false
+}

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Api\\ContractHub.Api.csproj": {}
+    "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Api\\ContractHub.Api.csproj": {}
   },
   "projects": {
-    "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Api\\ContractHub.Api.csproj": {
+    "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Api\\ContractHub.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Api\\ContractHub.Api.csproj",
+        "projectUniqueName": "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Api\\ContractHub.Api.csproj",
         "projectName": "ContractHub.Api",
-        "projectPath": "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Api\\ContractHub.Api.csproj",
+        "projectPath": "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Api\\ContractHub.Api.csproj",
         "packagesPath": "C:\\Users\\ABDO EL IDRISSI\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Api\\obj\\",
+        "outputPath": "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Api\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -32,11 +32,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Application\\ContractHub.Application.csproj": {
-                "projectPath": "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Application\\ContractHub.Application.csproj"
+              "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Application\\ContractHub.Application.csproj": {
+                "projectPath": "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Application\\ContractHub.Application.csproj"
               },
-              "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Infrastructure\\ContractHub.Infrastructure.csproj": {
-                "projectPath": "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Infrastructure\\ContractHub.Infrastructure.csproj"
+              "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Infrastructure\\ContractHub.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Infrastructure\\ContractHub.Infrastructure.csproj"
               }
             }
           }
@@ -103,14 +103,14 @@
         }
       }
     },
-    "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Application\\ContractHub.Application.csproj": {
+    "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Application\\ContractHub.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Application\\ContractHub.Application.csproj",
+        "projectUniqueName": "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Application\\ContractHub.Application.csproj",
         "projectName": "ContractHub.Application",
-        "projectPath": "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Application\\ContractHub.Application.csproj",
+        "projectPath": "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Application\\ContractHub.Application.csproj",
         "packagesPath": "C:\\Users\\ABDO EL IDRISSI\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Application\\obj\\",
+        "outputPath": "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Application\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -131,8 +131,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\ContractHub.Domain.csproj": {
-                "projectPath": "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\ContractHub.Domain.csproj"
+              "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\ContractHub.Domain.csproj": {
+                "projectPath": "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\ContractHub.Domain.csproj"
               }
             }
           }
@@ -182,14 +182,14 @@
         }
       }
     },
-    "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\ContractHub.Domain.csproj": {
+    "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\ContractHub.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\ContractHub.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\ContractHub.Domain.csproj",
         "projectName": "ContractHub.Domain",
-        "projectPath": "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\ContractHub.Domain.csproj",
+        "projectPath": "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\ContractHub.Domain.csproj",
         "packagesPath": "C:\\Users\\ABDO EL IDRISSI\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\obj\\",
+        "outputPath": "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -247,14 +247,14 @@
         }
       }
     },
-    "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Infrastructure\\ContractHub.Infrastructure.csproj": {
+    "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Infrastructure\\ContractHub.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Infrastructure\\ContractHub.Infrastructure.csproj",
+        "projectUniqueName": "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Infrastructure\\ContractHub.Infrastructure.csproj",
         "projectName": "ContractHub.Infrastructure",
-        "projectPath": "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Infrastructure\\ContractHub.Infrastructure.csproj",
+        "projectPath": "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Infrastructure\\ContractHub.Infrastructure.csproj",
         "packagesPath": "C:\\Users\\ABDO EL IDRISSI\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Infrastructure\\obj\\",
+        "outputPath": "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -275,11 +275,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Application\\ContractHub.Application.csproj": {
-                "projectPath": "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Application\\ContractHub.Application.csproj"
+              "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Application\\ContractHub.Application.csproj": {
+                "projectPath": "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Application\\ContractHub.Application.csproj"
               },
-              "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\ContractHub.Domain.csproj": {
-                "projectPath": "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\ContractHub.Domain.csproj"
+              "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\ContractHub.Domain.csproj": {
+                "projectPath": "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\ContractHub.Domain.csproj"
               }
             }
           }
@@ -318,7 +318,7 @@
               "target": "Package",
               "version": "[8.0.0, )"
             },
-            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+            "Pomelo.EntityFrameworkCore.MySql": {
               "target": "Package",
               "version": "[9.0.0, )"
             }

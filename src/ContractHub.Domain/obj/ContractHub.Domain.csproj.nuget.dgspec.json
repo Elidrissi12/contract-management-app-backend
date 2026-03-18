@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\ContractHub.Domain.csproj": {}
+    "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\ContractHub.Domain.csproj": {}
   },
   "projects": {
-    "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\ContractHub.Domain.csproj": {
+    "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\ContractHub.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\ContractHub.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\ContractHub.Domain.csproj",
         "projectName": "ContractHub.Domain",
-        "projectPath": "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\ContractHub.Domain.csproj",
+        "projectPath": "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\ContractHub.Domain.csproj",
         "packagesPath": "C:\\Users\\ABDO EL IDRISSI\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\obj\\",
+        "outputPath": "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

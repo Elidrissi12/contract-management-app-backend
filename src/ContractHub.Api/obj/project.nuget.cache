@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Llwsd5kZMDc=",
+  "dgSpecHash": "i/L8DB1qy6U=",
   "success": true,
-  "projectFilePath": "C:\\Users\\ABDO EL IDRISSI\\Desktop\\contract-management-app-backend\\src\\ContractHub.Api\\ContractHub.Api.csproj",
+  "projectFilePath": "C:\\Users\\ABDO EL IDRISSI\\desktop\\contract-management-app-backend\\src\\ContractHub.Api\\ContractHub.Api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\ABDO EL IDRISSI\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
     "C:\\Users\\ABDO EL IDRISSI\\.nuget\\packages\\automapper.extensions.microsoft.dependencyinjection\\12.0.1\\automapper.extensions.microsoft.dependencyinjection.12.0.1.nupkg.sha512",
@@ -48,8 +48,8 @@
     "C:\\Users\\ABDO EL IDRISSI\\.nuget\\packages\\microsoft.identitymodel.tokens\\7.0.3\\microsoft.identitymodel.tokens.7.0.3.nupkg.sha512",
     "C:\\Users\\ABDO EL IDRISSI\\.nuget\\packages\\microsoft.openapi\\1.2.3\\microsoft.openapi.1.2.3.nupkg.sha512",
     "C:\\Users\\ABDO EL IDRISSI\\.nuget\\packages\\mono.texttemplating\\3.0.0\\mono.texttemplating.3.0.0.nupkg.sha512",
-    "C:\\Users\\ABDO EL IDRISSI\\.nuget\\packages\\npgsql\\9.0.0\\npgsql.9.0.0.nupkg.sha512",
-    "C:\\Users\\ABDO EL IDRISSI\\.nuget\\packages\\npgsql.entityframeworkcore.postgresql\\9.0.0\\npgsql.entityframeworkcore.postgresql.9.0.0.nupkg.sha512",
+    "C:\\Users\\ABDO EL IDRISSI\\.nuget\\packages\\mysqlconnector\\2.4.0\\mysqlconnector.2.4.0.nupkg.sha512",
+    "C:\\Users\\ABDO EL IDRISSI\\.nuget\\packages\\pomelo.entityframeworkcore.mysql\\9.0.0\\pomelo.entityframeworkcore.mysql.9.0.0.nupkg.sha512",
     "C:\\Users\\ABDO EL IDRISSI\\.nuget\\packages\\swashbuckle.aspnetcore\\6.5.0\\swashbuckle.aspnetcore.6.5.0.nupkg.sha512",
     "C:\\Users\\ABDO EL IDRISSI\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\6.5.0\\swashbuckle.aspnetcore.swagger.6.5.0.nupkg.sha512",
     "C:\\Users\\ABDO EL IDRISSI\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\6.5.0\\swashbuckle.aspnetcore.swaggergen.6.5.0.nupkg.sha512",

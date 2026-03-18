@@ -9,3 +9,4 @@ C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub
 C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Domain\obj\Debug\net8.0\refint\ContractHub.Domain.dll
 C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Domain\obj\Debug\net8.0\ContractHub.Domain.pdb
 C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Domain\obj\Debug\net8.0\ref\ContractHub.Domain.dll
+C:\Users\ABDO EL IDRISSI\desktop\contract-management-app-backend\src\ContractHub.Domain\obj\Debug\net8.0\ContractHub.Domain.sourcelink.json

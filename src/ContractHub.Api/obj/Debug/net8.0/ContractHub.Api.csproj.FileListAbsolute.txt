@@ -30,8 +30,6 @@ C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub
 C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
 C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
 C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
-C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Api\bin\Debug\net8.0\Npgsql.dll
-C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Api\bin\Debug\net8.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
 C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
 C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
@@ -154,3 +152,6 @@ C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub
 C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Api\bin\Debug\net8.0\ContractHub.Api.staticwebassets.endpoints.json
 C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Api\obj\Debug\net8.0\staticwebassets.build.endpoints.json
 C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Api\obj\Debug\net8.0\staticwebassets\msbuild.ContractHub.Api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\ABDO EL IDRISSI\desktop\contract-management-app-backend\src\ContractHub.Api\bin\Debug\net8.0\MySqlConnector.dll
+C:\Users\ABDO EL IDRISSI\desktop\contract-management-app-backend\src\ContractHub.Api\bin\Debug\net8.0\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\ABDO EL IDRISSI\desktop\contract-management-app-backend\src\ContractHub.Api\obj\Debug\net8.0\ContractHub.Api.sourcelink.json

@@ -18,7 +18,6 @@ using Microsoft.IdentityModel.Tokens;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
 builder.Services.AddControllers()
     .AddFluentValidation(config =>
     {
@@ -28,7 +27,6 @@ builder.Services.AddControllers()
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
-// CORS for Next.js and React Native Expo
 var corsOrigins = builder.Configuration.GetSection("Cors:AllowedOrigins").Get<string[]>() ?? Array.Empty<string>();
 builder.Services.AddCors(options =>
 {
@@ -41,7 +39,6 @@ builder.Services.AddCors(options =>
     });
 });
 
-// DbContext
 builder.Services.AddDbContext<ContractHubDbContext>(options =>
 {
     var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
@@ -49,13 +46,11 @@ builder.Services.AddDbContext<ContractHubDbContext>(options =>
     options.UseMySql(connectionString, serverVersion);
 });
 
-// AutoMapper
 builder.Services.AddAutoMapper(cfg =>
 {
     cfg.AddProfile<ApplicationMappingProfile>();
 });
 
-// Application services
 builder.Services.AddScoped<IContractService, ContractService>();
 builder.Services.AddScoped<IClientService, ClientService>();
 builder.Services.AddScoped<INotificationService, NotificationService>();
@@ -63,10 +58,8 @@ builder.Services.AddScoped<IDashboardService, DashboardService>();
 builder.Services.AddScoped<IProfileService, ProfileService>();
 builder.Services.AddScoped<ISettingsService, SettingsService>();
 
-// Background services
 builder.Services.AddHostedService<ContractExpirationBackgroundService>();
 
-// JWT Authentication
 var jwtSection = builder.Configuration.GetSection("Jwt");
 var jwtKey = jwtSection["Key"] ?? "CHANGE_ME_SUPER_SECRET_KEY";
 var key = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(jwtKey));
@@ -92,7 +85,6 @@ builder.Services.AddAuthentication(options =>
 
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();

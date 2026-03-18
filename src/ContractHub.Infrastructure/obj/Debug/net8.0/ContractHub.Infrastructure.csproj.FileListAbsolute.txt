@@ -17,3 +17,4 @@ C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub
 C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Infrastructure\obj\Debug\net8.0\ContractHub.Infrastructure.pdb
 C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Infrastructure\obj\Debug\net8.0\ContractHub.Infrastructure.genruntimeconfig.cache
 C:\Users\ABDO EL IDRISSI\Desktop\contract-management-app-backend\src\ContractHub.Infrastructure\obj\Debug\net8.0\ref\ContractHub.Infrastructure.dll
+C:\Users\ABDO EL IDRISSI\desktop\contract-management-app-backend\src\ContractHub.Infrastructure\obj\Debug\net8.0\ContractHub.Infrastructure.sourcelink.json
